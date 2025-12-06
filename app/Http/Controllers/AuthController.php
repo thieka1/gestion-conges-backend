@@ -4,7 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Http\Requests\LoginRequest;
 use App\Http\Requests\UserRequest;
-use App\Services\AuthService;
+use App\services\AuthService;
 use App\services\UserService;
 use Illuminate\Http\Request;
 
